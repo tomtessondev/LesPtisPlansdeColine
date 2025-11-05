@@ -1,26 +1,107 @@
 @import "tailwindcss";
 
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F1E5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8F8886;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #433E3D;
+}
+
+/* Custom CSS Variables */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-primary: #F5F1E5;
+  --color-secondary: #433E3D;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-tt-hoves), system-ui, -apple-system, sans-serif;
+  background-color: #F5F1E5;
+  color: #2C2416;
+}
+
+/* Style pour les titres et textes importants */
+h1, h2, h3, h4, h5, h6,
+.title-style {
+  font-family: var(--font-Bethany-Elingston), system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+/* Tailles spécifiques pour chaque niveau de titre */
+h1 {
+  font-size: 2.5rem; /* 48px */
+  line-height: 1.2;
+  letter-spacing: 0.25em;
+}
+
+h2 {
+  font-size: 2.2rem; /* 36px */
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: 1.7rem; /* 30px */
+  line-height: 1.4;
+}
+
+h4 {
+  font-size: 1.3rem; /* 24px */
+  line-height: 1.4;
+}
+
+h5 {
+  font-size: 1.1rem; /* 20px */
+  line-height: 1.5;
+}
+
+h6 {
+  font-size: 0.9rem; /* 18px */
+  line-height: 1.5;
+}
+
+p, li {
+  font-size: 0.8rem; /* 18px */
+  line-height: 1.5;
+}
+
+/* Responsive - Tailles réduites sur mobile */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.2rem; /* 32px */
+  }
+  
+  h2 {
+    font-size: 0.9rem; /* 28px */
+  }
+  
+  h3 {
+    font-size: 0.7rem; /* 24px */
+  }
+  
+  h4 {
+    font-size: 0.5rem; /* 20px */
+  }
+  
+  h5 {
+    font-size: 0.3rem; /* 18px */
+  }
+  
+  h6 {
+    font-size: 0.1srem; /* 16px */
+  }
+  p, li {
+    font-size: 0.6srem; /* 16px */
+  }
 }
